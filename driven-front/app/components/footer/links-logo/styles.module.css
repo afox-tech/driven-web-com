@@ -1,0 +1,79 @@
+.footerRow {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+    gap: 2rem;
+}
+
+.linkContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.linksColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    width: 80%;
+}
+
+.linkTitle {
+    font-size: 1.2em;
+    font-weight: 300;
+    text-align: left;
+}
+
+.link {
+    display: flex;
+    align-items: flex-start;
+}
+
+.link:hover,
+.link:focus {
+    color: var(--col-primary-light-blue);
+}
+
+.signupColumn {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.logoLargeWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.logoLargeWrapper svg {
+    width: 90vw;
+    height: auto;
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .footerRow {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 1.5rem;
+    }
+
+    .linkContainer {
+        width: 100%;
+    }
+
+    .linkTitle {
+        font-size: 1.4em;
+    }
+
+    .logoLargeWrapper {
+        margin-top: 3rem;
+    }
+}

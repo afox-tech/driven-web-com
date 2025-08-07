@@ -1,0 +1,25 @@
+.episodesCarousel {
+    width: 100%;
+}
+
+.episodesContainer {
+    display: flex;
+    gap: 2%;
+    padding: 1rem 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    padding-left: 4%;
+}
+
+.episodesCarousel::-webkit-scrollbar {
+    display: none;
+}
+
+.buttonContainer {
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+    .buttonContainer {
+    }
+}

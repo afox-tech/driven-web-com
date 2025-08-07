@@ -1,0 +1,40 @@
+{
+    "name": "driven-web-com",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev --turbopack",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "prepare": "cd .. && husky driven-front/.husky"
+    },
+    "dependencies": {
+        "@next/third-parties": "^15.3.3",
+        "@portabletext/react": "^3.2.1",
+        "@portabletext/types": "^2.0.13",
+        "@sanity/image-url": "^1.1.0",
+        "classnames": "^2.5.1",
+        "lenis": "^1.2.3",
+        "motion": "^12.7.3",
+        "next": "15.2.4",
+        "next-sanity": "^9.9.9",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "sanity-image": "^1.0.0",
+        "styled-components": "^6.1.17",
+        "use-media": "^1.5.0",
+        "zustand": "^5.0.4"
+    },
+    "devDependencies": {
+        "@eslint/eslintrc": "^3",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^9",
+        "eslint-config-next": "15.2.4",
+        "husky": "^9.1.7",
+        "prettier": "2.8.8",
+        "typescript": "^5"
+    }
+}

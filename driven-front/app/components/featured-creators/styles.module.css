@@ -1,0 +1,69 @@
+.featuredCreators {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10vh;
+    gap: 10vh;
+}
+
+.titleRow {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.titleContainer {
+    margin-bottom: 3vh;
+}
+
+.title {
+    margin: 12vh 6% 3vh 6%;
+}
+
+.description {
+    padding: 0 6% 4vh 6%;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.creatorsRow {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .featuredCreators {
+        margin-top: 0;
+    }
+
+    .titleRow {
+        flex-direction: row;
+    }
+
+    .titleContainer {
+        width: 50%;
+        height: 100%;
+        padding: 20vh 0 0 4vw;
+    }
+
+    .descriptionContainer {
+        width: 50%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        padding-top: 20vh;
+    }
+
+    .description {
+        padding-left: 0;
+        max-width: 26em;
+    }
+
+    .buttonContainer {
+        text-align: left;
+        justify-content: left;
+    }
+}

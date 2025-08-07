@@ -1,0 +1,6 @@
+export const BUTTON_STYLES = {
+  PRIMARY: 'PRIMARY',
+  SECONDARY: 'SECONDARY',
+  TERTIARY: 'TERTIARY',
+  TEXT: 'TEXT',
+};

@@ -1,0 +1,83 @@
+.heroComponentSection {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.backgroundVideoContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+}
+
+.backgroundVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.title {
+}
+
+.title em {
+    display: block;
+}
+
+.title h1 {
+    font-size: 2.77rem;
+}
+
+.description {
+    margin-top: 2.8vw;
+    margin-bottom: 3.47vw;
+}
+
+.heroContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    margin: 0 var(--content-margin);
+}
+
+.buttonContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1vh;
+}
+
+.buttonContainer a {
+    margin-bottom: 1.23vw;
+    width: 100%;
+    max-width: 300px;
+}
+
+@media (min-width: 768px) {
+    .title h1 {
+        font-size: 4.66em;
+    }
+    .description {
+        max-width: 33vw;
+    }
+
+    .buttonContainer {
+        flex-direction: row;
+        align-items: left;
+        gap: 0;
+    }
+
+    .buttonContainer a {
+        margin-right: 1.23vw;
+        width: fit-content;
+        max-width: none;
+    }
+}

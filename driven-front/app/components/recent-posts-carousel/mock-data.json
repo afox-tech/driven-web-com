@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1",
+        "author": {
+            "name": "Alice Johnson",
+            "avatarUrl": "https://randomuser.me/api/portraits/women/1.jpg"
+        },
+        "timestamp": "2025-05-29T12:23:00Z",
+        "bodyText": "Took my new car for a spin along the coast today. The handling is incredible! 🚗💨",
+        "imageUrl": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d",
+        "likeCount": 34,
+        "commentCount": 5
+    },
+    {
+        "id": "2",
+        "author": {
+            "name": "Bob Smith",
+            "avatarUrl": "https://randomuser.me/api/portraits/men/2.jpg"
+        },
+        "timestamp": "2025-05-29T17:10:00Z",
+        "bodyText": "Just finished detailing my car. Nothing beats that fresh waxed look!",
+        "imageUrl": "https://images.unsplash.com/photo-1511918984145-48de785d4c4e",
+        "likeCount": 21,
+        "commentCount": 3
+    },
+    {
+        "id": "3",
+        "author": {
+            "name": "Carla Gomez",
+            "avatarUrl": "https://randomuser.me/api/portraits/women/3.jpg"
+        },
+        "timestamp": "2023-06-10T12:45:00Z",
+        "bodyText": "Attended my first car meet today. So many amazing rides and friendly people!",
+        "imageUrl": "https://images.unsplash.com/photo-1462392246754-28dfa2df8e6b",
+        "likeCount": 15,
+        "commentCount": 2
+    },
+    {
+        "id": "4",
+        "author": {
+            "name": "David Lee",
+            "avatarUrl": "https://randomuser.me/api/portraits/men/4.jpg"
+        },
+        "timestamp": "2024-06-10T11:30:00Z",
+        "bodyText": "Caught this classic Mustang at a red light. What a beauty!",
+        "imageUrl": "https://images.unsplash.com/photo-1502877338535-766e1452684a",
+        "likeCount": 42,
+        "commentCount": 7
+    },
+    {
+        "id": "5",
+        "author": {
+            "name": "Emily Chen",
+            "avatarUrl": "https://randomuser.me/api/portraits/women/5.jpg"
+        },
+        "timestamp": "2024-06-10T10:05:00Z",
+        "bodyText": "Learning to drive stick shift today. Wish me luck!",
+        "imageUrl": "https://images.unsplash.com/photo-1517948430535-1e246c7c8b67",
+        "likeCount": 18,
+        "commentCount": 1
+    }
+]

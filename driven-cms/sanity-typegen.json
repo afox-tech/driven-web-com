@@ -1,0 +1,5 @@
+{
+  "path": "../driven-front/app/**/*.{ts,tsx,js,jsx}",
+  "schema": "./schema.json",
+  "generates": "../driven-front/app/sanity/types.ts"
+}

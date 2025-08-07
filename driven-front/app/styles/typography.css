@@ -1,0 +1,156 @@
+body {
+    font-family: var(--font-dm-sans);
+    font-size: 18px;
+    color: var(--col-primary-white);
+    background-color: var(--col-primary-black);
+    line-height: 1.6;
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--font-record-lazer);
+    font-size: 2.22rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.8;
+    margin-bottom: 0;
+}
+
+h1.super {
+    font-size: 2.77rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-family: var(--font-record-lazer);
+    font-size: 1.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 0.8;
+    margin-bottom: 0;
+}
+
+h2.lightBlue {
+    color: var(--col-primary-light-blue);
+}
+
+h3 {
+    font-family: var(--font-record-lazer);
+    font-size: 1.66rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.8;
+    margin-bottom: 0;
+}
+
+h4 {
+    font-family: var(--font-record-lazer);
+    font-size: 1.66rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 1.05;
+    margin-bottom: 0;
+}
+
+h5 {
+    font-family: var(--font-dm-sans);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.22;
+    margin-bottom: 0;
+}
+
+h5.eyebrow {
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+    text-decoration: underline;
+    text-transform: capitalize;
+    color: var(--col-primary-light-blue);
+}
+
+p {
+    width: 100%;
+    text-align: center;
+}
+
+p.bodyLarge {
+    font-size: 1.22rem;
+}
+
+p.bodySmall {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+em {
+    font-style: italic;
+    color: var(--col-primary-light-blue);
+}
+
+a.link {
+    font-family: var(--font-dm-sans);
+    font-size: 1em;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+@media (min-width: 768px) {
+    body {
+        font-size: 1.25vw;
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 4em;
+    }
+
+    h1.super {
+        font-size: 4.66em;
+    }
+
+    h2 {
+        font-size: 3.33em;
+    }
+
+    h3 {
+        font-size: 2.66em;
+    }
+
+    h4 {
+        font-size: 1.66em;
+    }
+
+    h5 {
+        font-size: 1em;
+    }
+
+    h5.eyebrow {
+        font-size: 1em;
+    }
+
+    p {
+        text-align: left;
+    }
+
+    p.bodyLarge {
+        font-size: 1.22em;
+    }
+
+    p.bodySmall {
+        font-size: 1em;
+    }
+
+    p.smallText {
+        font-size: 0.8em;
+    }
+
+    a.link {
+        font-size: 1.33em;
+    }
+}

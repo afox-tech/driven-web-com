@@ -1,0 +1,47 @@
+.rightButtons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1vw;
+    padding: 2vh 4vw 0 0;
+}
+
+.rightButtons > a {
+    height: 10vw;
+    line-height: 10vw;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.burgerButton {
+    width: 10vw;
+    height: 10vw;
+
+    background-color: var(--col-secondary-cool-grey-5);
+    cursor: pointer;
+    border: 0;
+    border-radius: 0px;
+    padding: 2vw;
+    transition: background-color 0.2s linear;
+}
+
+.burgerActive {
+    background-color: var(--col-primary-white);
+}
+
+@media (min-width: 768px) {
+    .rightButtons {
+        padding-top: 3.6vh;
+    }
+
+    .burgerButton {
+        width: 2.9vw;
+        height: 2.9vw;
+        padding: 0.5vw;
+    }
+
+    .rightButtons > a {
+        height: 2.9vw;
+        line-height: 2.9vw;
+    }
+}

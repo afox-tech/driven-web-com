@@ -1,0 +1,4 @@
+.appContainer {
+    position: relative;
+    overflow-y: hidden;
+}

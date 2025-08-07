@@ -1,0 +1,287 @@
+.drivenButton {
+    padding: 0.44em 0.88em;
+    text-transform: uppercase;
+    font-style: italic;
+    cursor: pointer;
+    font-family: var(--font-record-lazer);
+    font-weight: 300;
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    z-index: 1;
+}
+
+.drivenButton::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -1px;
+    width: calc(100% + 1px);
+    height: 100%;
+    background-color: var(--col-primary-light-blue);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: -1;
+}
+
+.primaryButton {
+    background-color: var(--col-primary-blue);
+    color: var(--col-primary-white);
+}
+
+.primaryButton:hover::before,
+.primaryButton:focus::before {
+    transform: translateX(0);
+}
+
+.primaryButton:hover,
+.primaryButton:focus {
+    color: var(--col-primary-black);
+}
+
+.primaryButton:active::before {
+    transform: translateX(0);
+    opacity: 0.6;
+}
+
+.primaryButton:active {
+    background-color: var(--col-primary-light-blue);
+    color: var(--col-primary-black);
+}
+
+.secondaryButton {
+    background-color: var(--col-primary-white);
+    color: var(--col-primary-black);
+}
+
+.secondaryButton::before {
+    background-color: var(--col-primary-blue);
+}
+
+.secondaryButton:hover::before,
+.secondaryButton:focus::before {
+    transform: translateX(0);
+}
+
+.secondaryButton:hover,
+.secondaryButton:focus {
+    color: var(--col-primary-white);
+}
+
+.secondaryButton:active::before {
+    transform: translateX(0);
+    opacity: 0.6;
+}
+
+.secondaryButton:active {
+    background-color: var(--col-primary-blue);
+    color: var(--col-primary-white);
+}
+
+.tertiaryButton {
+    background-color: transparent;
+    border: 1px solid var(--col-primary-white);
+    color: var(--col-primary-white);
+}
+
+.tertiaryButton::before {
+    background-color: var(--col-primary-white);
+}
+
+.tertiaryButton:hover::before,
+.tertiaryButton:focus::before {
+    transform: translateX(0);
+}
+
+.tertiaryButton:hover,
+.tertiaryButton:focus {
+    color: var(--col-primary-black);
+    border-color: transparent;
+}
+
+.tertiaryButton:active::before {
+    transform: translateX(0);
+    opacity: 0.6;
+}
+
+.tertiaryButton:active {
+    background-color: var(--col-primary-white);
+    color: var(--col-primary-black);
+    border-color: none;
+}
+
+.splitButton {
+    padding: 0;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: stretch;
+    box-shadow: none;
+}
+
+.splitText {
+    background: var(--col-primary-white);
+    color: var(--col-primary-black);
+    font-family: var(--font-record-lazer);
+    font-weight: 700;
+    font-style: italic;
+    text-transform: uppercase;
+    padding: 0.44em 0.66em;
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    letter-spacing: 0.02em;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    z-index: 1;
+}
+
+.splitText::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -1px;
+    width: calc(100% + 1px);
+    height: 100%;
+    background-color: var(--col-primary-blue);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: -1;
+}
+
+.splitText:hover::before,
+.splitText:focus::before {
+    transform: translateX(0);
+}
+
+.splitText:hover,
+.splitText:focus {
+    color: var(--col-primary-white);
+}
+
+.splitText:active::before {
+    transform: translateX(0);
+    opacity: 0.6;
+}
+
+.splitText:active {
+    background: var(--col-primary-blue);
+    color: var(--col-primary-white);
+}
+
+.splitIcon {
+    background: var(--col-primary-blue);
+    color: var(--col-primary-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.44em;
+    font-size: 1.5em;
+    transition: background 0.2s;
+}
+
+.textButton {
+    font-family: var(--font-dm-sans);
+    background: none;
+    color: var(--col-primary-light-blue);
+    border: none;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1.2;
+    text-decoration: underline;
+    text-transform: none;
+    cursor: pointer;
+    transition: color 0.2s;
+    display: inline;
+}
+
+.textButton:hover,
+.textButton:focus {
+    color: var(--col-primary-white);
+    text-decoration: underline;
+}
+
+.textButton:active {
+    color: var(--col-primary-white);
+    text-decoration: underline;
+    opacity: 0.6;
+}
+
+.iconGap {
+    margin-left: 0.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1em;
+}
+
+.iconGap svg {
+    transition: fill;
+    width: 1em;
+    height: 1em;
+}
+
+.primaryButton:hover .iconGap svg,
+.primaryButton:focus .iconGap svg,
+.primaryButton:active .iconGap svg {
+    fill: var(--col-primary-black);
+}
+
+.secondaryButton:hover .iconGap svg,
+.secondaryButton:focus .iconGap svg,
+.secondaryButton:active .iconGap svg {
+    fill: var(--col-primary-white);
+}
+
+.tertiaryButton:hover .iconGap svg,
+.tertiaryButton:focus .iconGap svg,
+.tertiaryButton:active .iconGap svg {
+    fill: var(--col-primary-black);
+}
+
+.carouselButton {
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    background-color: var(--col-primary-white);
+    color: var(--col-primary-black);
+    border: none;
+}
+
+.carouselButton:hover,
+.carouselButton:focus {
+    background-color: var(--col-primary-light-blue);
+}
+
+.carouselButton:active {
+    background-color: var(--col-primary-light-blue);
+    opacity: 0.6;
+}
+
+.carouselButton:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.carouselButton svg {
+    width: 50%;
+    height: 50%;
+}
+
+@media (max-width: 768px) {
+    .drivenButton {
+        font-size: 0.8em;
+    }
+}
+
+@media (min-width: 768px) {
+    .carouselButton {
+        width: 3vw;
+        height: 3vw;
+    }
+}

@@ -1,0 +1,15 @@
+:root {
+    --col-primary-white: #ffffff;
+    --col-primary-light-blue: #19c3ee;
+    --col-primary-blue: #0a49da;
+    --col-primary-grey: #555555;
+    --col-primary-dark-grey: #10141a;
+    --col-primary-black: #000000;
+
+    --col-secondary-cool-grey-1: #d2d8de;
+    --col-secondary-cool-grey-2: #afb5bd;
+    --col-secondary-cool-grey-3: #8c939c;
+    --col-secondary-cool-grey-4: #69717c;
+    --col-secondary-cool-grey-5: #464f5b;
+    --col-secondary-cool-grey-6: #232c3a;
+}

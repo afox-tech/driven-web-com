@@ -1,0 +1,47 @@
+.recentPostsContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 6vw 4vw 4vw 4vw;
+}
+
+.titleRow {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vh 0 0 0;
+}
+
+.carouselContainer {
+    width: 100%;
+    height: 100%;
+}
+
+.postsContainer {
+    display: flex;
+    gap: 2%;
+    padding: 1rem 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.followButton {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    margin-top: 2vh;
+}
+
+@media (min-width: 768px) {
+    .titleRow {
+        padding: 4vh 0 4vh 0;
+    }
+
+    .followButton {
+        justify-content: center;
+    }
+}

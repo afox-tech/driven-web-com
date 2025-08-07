@@ -1,0 +1,82 @@
+.episodesCarousel {
+    display: flex;
+    flex-direction: column;
+    gap: 4%;
+    width: 100%;
+    padding: 4vh 4vw 4vh;
+}
+
+.border {
+    width: 100%;
+    border-top: 2px solid var(--col-secondary-cool-grey-6);
+}
+
+.episodesContainer {
+    display: flex;
+    gap: 2%;
+    padding: 1rem 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.episodesCarousel::-webkit-scrollbar {
+    display: none;
+}
+
+.carouselHeader {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: flex-end;
+    align-items: center;
+    margin: auto;
+    padding: 2vh 0 0 0;
+}
+
+.carouselHeaderContent {
+    display: flex;
+    width: 100%;
+    height: 70%;
+    justify-content: space-between;
+}
+
+.carouselButtons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.carouselHeaderTitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 100%;
+    text-align: left;
+    gap: 0.5rem;
+}
+
+.carouselFooter {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 2vh 0 0 0;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+    .episodesCarousel {
+        margin-bottom: 0;
+    }
+
+    .carouselHeader {
+        padding: 4vh 0 4vh 0;
+    }
+
+    .carouselHeaderContent {
+        height: 100%;
+    }
+
+    .carouselFooter {
+        padding: 4vh 0 0 0;
+    }
+}

@@ -1,0 +1,21 @@
+name: PR Checks
+on:
+  pull_request:
+    types: [opened, edited, reopened]
+    branches: [main, develop]
+jobs:
+  build:
+    name: Test Build
+    runs-on: ubuntu-latest
+    environment: test
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Test Build Status
+        id: build-image
+        env:
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          cd driven-front 
+          cp env-files/test/.test-env .env
+          docker build  .

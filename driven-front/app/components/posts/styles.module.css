@@ -1,0 +1,129 @@
+.postItem {
+    flex: 0 0 65%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    overflow: hidden;
+    align-items: center;
+    background: var(--col-primary-dark-grey);
+    padding: 0.5rem;
+}
+
+.imageContainer {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.imageContainer > img {
+    object-fit: cover;
+}
+
+.buttonsContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1vw;
+}
+
+.postHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1vw;
+    width: 100%;
+    position: relative;
+}
+
+.postHeaderAvatar {
+    position: relative;
+    width: 2.26rem;
+    height: 2.26rem;
+}
+
+.postHeaderAvatarImage {
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.postHeaderInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.2rem;
+}
+
+.postHeaderInfoName {
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.postHeaderInfoDate {
+    font-size: 0.6rem;
+    font-weight: 400;
+    color: var(--col-secondary-cool-grey-4);
+}
+
+.postHeaderActions {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.postDescription {
+    text-align: left;
+    font-size: 0.75rem;
+}
+
+.postStats {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+}
+
+.postStatsItem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+}
+
+.postStatsItemText {
+    font-size: 0.5rem;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+    .postItem {
+        flex: 0 0 25%;
+        padding: 0.6em;
+    }
+
+    .postHeaderInfoName {
+        font-size: 1em;
+    }
+
+    .postHeaderInfoDate {
+        font-size: 0.8em;
+    }
+
+    .postDescription {
+        font-size: 1em;
+    }
+
+    .postStatsItemText {
+        font-size: 0.6em;
+    }
+
+    .postHeaderAvatar {
+        width: 3em;
+        height: 3em;
+    }
+}

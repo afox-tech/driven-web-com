@@ -1,0 +1,45 @@
+.applicationNavigation {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: var(--col-secondary-cool-grey-6);
+}
+
+.navigationMenuContainer {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 19vh;
+    margin-bottom: 18vh;
+    height: 63vh;
+    margin-left: 4vw;
+    margin-right: 4vw;
+}
+
+.navigationFooter {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.navigationSocialLinks > a {
+    margin: 0 1.5vw;
+}
+
+@media (min-width: 768px) {
+    .navigationMenuContainer {
+        margin-left: 2.5vw;
+        margin-right: 2.5vw;
+    }
+}

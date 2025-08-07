@@ -1,0 +1,5 @@
+echo "LINTING>>>>>>>>>>>>>>>>>>>>>>>>>>>>"
+cd driven-front
+yarn lint
+echo "TEST BUILD>>>>>>>>>>>>>>>>>>>>>>>>>>>>"
+yarn build

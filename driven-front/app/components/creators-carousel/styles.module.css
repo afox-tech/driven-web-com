@@ -1,0 +1,51 @@
+.moreCreatorsContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 4vh 4vw 4vh;
+}
+
+.border {
+    width: 100%;
+    border-top: 2px solid var(--col-secondary-cool-grey-6);
+}
+
+.titleRow {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vh 0 0 0;
+}
+
+.title {
+}
+
+.buttons {
+}
+
+.carouselContainer {
+    width: 100%;
+    height: 100%;
+}
+
+.creatorsContainer {
+    display: flex;
+    gap: 2%;
+    padding: 1rem 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.creatorsCarousel::-webkit-scrollbar {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .titleRow {
+        padding: 4vh 0 4vh 0;
+    }
+}

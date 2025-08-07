@@ -1,0 +1,111 @@
+.carouselPanelSection {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title em {
+    display: block;
+}
+
+.carouselPanel {
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 4vw;
+    margin-bottom: 6vh;
+}
+
+.carouselPanelVideo {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carouselPanelVideo video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.description {
+    width: 100%;
+    height: 16vh;
+    padding: 0 30px;
+    margin-bottom: 1vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttonContainer {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .carouselPanelSection {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .textContainer {
+        width: 50%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: left;
+        padding-left: 5%;
+    }
+
+    .carouselPanel {
+        width: 50%;
+        height: 100%;
+        padding: 0 4vw;
+    }
+
+    .title {
+        height: auto;
+        justify-content: left;
+        align-items: flex-start;
+        margin-bottom: 2vh;
+    }
+
+    .title h4 {
+        width: 100%;
+        text-align: left;
+    }
+
+    .description {
+        width: 65%;
+        height: 14vh;
+        padding: 0;
+    }
+
+    .buttonContainer {
+        height: 10vh;
+        display: flex;
+        flex-direction: row;
+        justify-content: left;
+        align-items: left;
+    }
+}

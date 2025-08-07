@@ -1,0 +1,28 @@
+.faqsComponent {
+    margin-top: 10vh;
+}
+
+.title {
+    font-size: 5.55rem;
+    color: var(--col-secondary-cool-grey-6);
+    font-style: italic;
+    margin-top: 2vh;
+    margin-bottom: 5vh;
+    text-align: left;
+    padding: 0 4vw;
+}
+
+.border {
+    margin: 0 4vw;
+    border-top: 1px solid var(--col-secondary-cool-grey-6);
+}
+
+@media (min-width: 768px) {
+    .faqsComponent {
+        margin-top: 20vh;
+    }
+
+    .title {
+        font-size: 7.77vw;
+    }
+}
